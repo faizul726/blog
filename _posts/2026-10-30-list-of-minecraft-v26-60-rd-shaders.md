@@ -39,6 +39,7 @@ excerpt: Community-maintained list of RenderDragon shaders that work on Minecraf
 {: .prompt-tip }
 
 ### New and Uncommon Shaders
+- Newb X Feathered [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-feathered/download/9751842) / [iOS](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-feathered/download/9751854) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-feathered/gallery) <!--v1.0 Nov 30-->
 - Dungeoned Shader (Minecraft Dungeons-like shader) [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/dungeoned-shader/download/9733968) / [iOS](https://www.curseforge.com/minecraft-bedrock/texture-packs/dungeoned-shader/download/9733972) / [Windows](https://www.curseforge.com/minecraft-bedrock/texture-packs/dungeoned-shader/download/9733952) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/dungeoned-shader/gallery) <!--v1.0 Nov 23-->
 - [IzH RD shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/izh-rd-official/download/9625122) [★] - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/izh-rd-official/gallery) <!--Nov 18 update-->
 - [Rebuilt Shader RD](https://github.com/faizul118/files/raw/1d0aaf81e6d5e993c50ec2a0d400199a40f57804/RenderDragon%20Shaders/v26.60/ReBuiltShaderRD-v1.26.60-multiplatform-20261107.zip.mcpack) (unofficial port)
@@ -58,7 +59,6 @@ Newb Classic and shaders that are based on Newb X Legacy
 
 - [**Newb Classic**](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-shader/download/9415377) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-shader/gallery)
 
-- Newb x Feathered [Android](https://www.mediafire.com/file/ti890s6r20qaej7/nf-1.0-android.mcpack/file) / [iOS](https://www.mediafire.com/file/68o55axnalop159/nf-1.0-ios.mcpack/file) - [Screenshots (join Newb community discord server)](https://discord.com/channels/844591537430069279/1573527624641159329)
 - Newb X Manyzz [Default](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-manyzz/download/9717708) / [LITE](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-manyzz-lite/download/9750606) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-manyzz/gallery)
 - Newb x Unwind [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-unwind/download/9748065) / [Windows](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-unwind/download/9748055) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-unwind/gallery)
 - Newb X Solstice [Default](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-solstice/download/9731294) / [LITE](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-solstice/download/9731252) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-solstice/gallery)
