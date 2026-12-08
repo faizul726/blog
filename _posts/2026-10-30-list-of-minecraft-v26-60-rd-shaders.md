@@ -39,6 +39,7 @@ excerpt: Community-maintained list of RenderDragon shaders that work on Minecraf
 {: .prompt-tip }
 
 ### New and Uncommon Shaders
+- [Project Stasis](https://www.curseforge.com/minecraft-bedrock/texture-packs/project-stasis/download/10115400) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/project-stasis/gallery) 
 - Newb X Feathered [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-feathered/download/9751842) / [iOS](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-feathered/download/9751854) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-feathered/gallery) <!--v1.0 Nov 30-->
 - Dungeoned Shader (Minecraft Dungeons-like shader) [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/dungeoned-shader/download/9733968) / [iOS](https://www.curseforge.com/minecraft-bedrock/texture-packs/dungeoned-shader/download/9733972) / [Windows](https://www.curseforge.com/minecraft-bedrock/texture-packs/dungeoned-shader/download/9733952) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/dungeoned-shader/gallery) <!--v1.0 Nov 23-->
 - [IzH RD shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/izh-rd-official/download/9625122) [★] - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/izh-rd-official/gallery) <!--Nov 18 update-->
