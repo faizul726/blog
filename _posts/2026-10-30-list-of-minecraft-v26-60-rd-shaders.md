@@ -59,7 +59,7 @@ excerpt: Community-maintained list of RenderDragon shaders that work on Minecraf
 ### Newb Variants
 Newb Classic and shaders that are based on Newb X Legacy
 
-- [**Newb Classic**](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-daydream/files/9914188) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-shader/gallery)
+- [**Newb Classic**](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-shader/download/9415377) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-shader/gallery)
 
 - Newb X Blissful [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-blissful-hdr-rewrite/download/10133442) - [Screenshots (scroll down)](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-blissful-hdr-rewrite)
 - Newb X Zae [Android](https://www.mediafire.com/file/scfqoc71foc1la7/nxz-1.0-android%283%29.mcpack/file) - [Screenshots (join Newb community discord server)](https://discord.com/channels/844591537430069279/1571154990146261042)
@@ -104,8 +104,10 @@ Shaders intended for specific purposes, such as night vision or displaying redst
 ---
 
 ### Deferred Shaders (shaders that require Vibrant Visuals[^2])
-- **Mirai v5.0.0** [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/download/10266929) / [Windows](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/download/10266868) / [iOS](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/download/10266848) - [Website](https://bambosan.github.io/mirai) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/gallery)
-- [Lynx's Post Processing](https://www.curseforge.com/minecraft-bedrock/texture-packs/lynxs-post-processing/download/9383662) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/lynxs-post-processing/gallery)
+- **Mirai** - [Website](https://bambosan.github.io/mirai) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/gallery)
+  - v5.0.0 [26.70+] [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/download/10266929) / [Windows](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/download/10266868) / [iOS](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/download/10266848)
+  - v4.1.0 [26.60 - 26.66] [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/download/9746447) / [Windows](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/download/9746430) / [iOS](https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders/download/9746423)
+- [Lynx's Post Processing \[26.60 - 26.66\]](https://www.curseforge.com/minecraft-bedrock/texture-packs/lynxs-post-processing/download/9383662) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/lynxs-post-processing/gallery)
 
 ---
 
