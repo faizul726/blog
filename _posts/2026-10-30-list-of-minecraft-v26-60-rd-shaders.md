@@ -39,6 +39,7 @@ excerpt: Community-maintained list of RenderDragon shaders that work on Minecraf
 {: .prompt-tip }
 
 ### New and Uncommon Shaders
+- [Chunk Loading animation](https://www.curseforge.com/minecraft-bedrock/texture-packs/chunk-loading-animation/download/10462341) - [Screenshot](https://media.forgecdn.net/attachments/description/null/description_7653482a-95e5-4547-b6ae-2a3110ec6bfb.gif)
 - [Curvex Shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/curvex-shader/download/10270000) - [Screenshots (scroll down)](https://www.curseforge.com/minecraft-bedrock/texture-packs/curvex-shader)
 - [Project Stasis](https://www.curseforge.com/minecraft-bedrock/texture-packs/project-stasis/download/10115400) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/project-stasis/gallery) 
 - Newb X Feathered [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-feathered/download/9751842) / [iOS](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-feathered/download/9751854) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-feathered/gallery) <!--v1.0 Nov 30-->
