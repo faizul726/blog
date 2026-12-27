@@ -39,7 +39,7 @@ excerpt: Community-maintained list of RenderDragon shaders that work on Minecraf
 {: .prompt-tip }
 
 ### New and Uncommon Shaders
-- [Miration Shader (MSBE)](https://www.mediafire.com/file/zd0rwwv1lhrt5ug/MirationShader.mcpack/file) - [Screenshots (join CBGz community on discord)](https://discord.gg/cbgz)
+- [Miration Shader (MSBE)](https://www.mediafire.com/file/zd0rwwv1lhrt5ug/MirationShader.mcpack/file) by a handsome guy - [Screenshots (join CBGz community on discord)](https://discord.gg/cbgz)
 - [IzH RD shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/izh-rd-official/download/10569789) [★] - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/izh-rd-official/gallery) <!--Dec 26-->
 - [Pixels Shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/pixels-shader/download/10465574) (pixelated effect) (works for Fancy, Vibrant Visuals, RTX) - [Screenshots (scroll down)](https://www.curseforge.com/minecraft-bedrock/texture-packs/pixels-shader)
 - [Chunk Loading animation](https://www.curseforge.com/minecraft-bedrock/texture-packs/chunk-loading-animation/download/10462341) - [Screenshot](https://media.forgecdn.net/attachments/description/null/description_7653482a-95e5-4547-b6ae-2a3110ec6bfb.gif)
@@ -92,6 +92,7 @@ Newb Classic and shaders that are based on Newb X Legacy
 - [Newb x Clear](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-clear/download/9388637) - [Screenshots (scroll down)](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-clear)
 - [Newb Tropisphere](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-tropisphere/download/9381778) [★] - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-tropisphere/gallery)
 - [Newb X Apocalipsis](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-apocalipsis/download/9373425) - [Screenshots (scroll down)](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-apocalipsis)
+
 ---
 
 ### Themed shaders
