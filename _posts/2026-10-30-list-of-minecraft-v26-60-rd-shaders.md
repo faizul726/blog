@@ -39,6 +39,7 @@ excerpt: Community-maintained list of RenderDragon shaders that work on Minecraf
 {: .prompt-tip }
 
 ### New and Uncommon Shaders
+- [IHCS project](https://www.curseforge.com/minecraft-bedrock/texture-packs/ihcs-project/download/10673711) [★] - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/ihcs-project/gallery)
 - [Miration Shader (MSBE)](https://www.mediafire.com/file/zd0rwwv1lhrt5ug/MirationShader.mcpack/file) by a handsome guy - [Screenshots (join CBGz community on discord)](https://discord.gg/cbgz)
 - [IzH RD shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/izh-rd-official/download/10569789) [★] - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/izh-rd-official/gallery) <!--Dec 26-->
 - [Pixels Shader](https://www.curseforge.com/minecraft-bedrock/texture-packs/pixels-shader/download/10465574) (pixelated effect) (works for Fancy, Vibrant Visuals, RTX) - [Screenshots (scroll down)](https://www.curseforge.com/minecraft-bedrock/texture-packs/pixels-shader)
@@ -64,6 +65,7 @@ Newb Classic and shaders that are based on Newb X Legacy
 
 - [**Newb Classic**](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-shader/download/9415377) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-shader/gallery)
 
+- Newb Explementary Edition [Default](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-explementary-edition/download/10708458) / [High](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-explementary-edition/download/10708470) - [Screenshots (scroll down)](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-explementary-edition)
 - Newb X Blissful Mellow [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-blissful-mellow/download/10377302) - [Screenshots (scroll down)](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-blissful-mellow)
 - Newb X Zae [Android](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-zae/download/10424585) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-zae/gallery)
 - [Newb x Daydream](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-daydream/download/10521571) - [Screenshots](https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-x-daydream/gallery) <!--Dec 26-->
